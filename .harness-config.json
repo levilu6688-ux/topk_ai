@@ -1,0 +1,24 @@
+{
+  "project_name": "topk_ai",
+  "rtl": {
+    "root": "rtl/",
+    "top_module": "npu_topk_core",
+    "top_file": "rtl/npu_topk_core.sv",
+    "status": "provided"
+  },
+  "verif": {
+    "root": "verif/",
+    "simulator": "vcs",
+    "uvm_version": "1.2",
+    "top": "topk_tb_top",
+    "dut_select_define": "TOPK_DUT_RTL",
+    "default_variant": "proxy",
+    "result_prefix": "TOPK_RESULT",
+    "interfaces": ["ctrl", "rdma_axis", "wdma_axis"]
+  },
+  "design_spec": {
+    "path": "D:/git_repo/npu8860_ai.wiki/topk",
+    "version": "HL v0.2 / LL v0.5",
+    "date": "2026-09-18"
+  }
+}

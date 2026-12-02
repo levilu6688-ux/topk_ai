@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tmp-tests/
+simv*
+csrc/
+ucli.key
+*.log
+*.vpd
+*.fsdb
+verif/build/
+verif/regress/results/
+verif/regress/*.daidir/
+verif/regress/*.key
+output/

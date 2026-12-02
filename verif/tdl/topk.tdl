@@ -1,0 +1,19 @@
+template topk_proxy_base {
+  +data_base topk_proxy
+  +vlog_opts -ntb_opts uvm-1.2 -timescale=1ns/1ps
+  +vcs_opts -ntb_opts uvm-1.2 -kdb -debug_access+all -assert svaext topk_tb_top
+  +sim_opts +UVM_TESTNAME=topk_smoke_test
+}
+
+test topk_compile_smoke extends topk_proxy_base {
+}
+
+# Enable only after rtl.f and topk_rtl_wrap.sv have been reviewed.
+template topk_rtl_base extends topk_proxy_base {
+  +data_base topk_rtl
+  +fdef TOPK_DUT_RTL
+  +vlog_opts +define+TOPK_DUT_RTL
+}
+
+test topk_rtl_smoke extends topk_rtl_base {
+}
